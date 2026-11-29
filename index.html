@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Site Memory AI</title>
+<meta name="description" content="SITE MEMORY AI — платформа 4WARD: архитектурная память зданий, анализ настоящего и концепции будущего.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@400;500;700;800&family=Nunito:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+
+<div class="grain" aria-hidden="true"></div>
+<div class="atmos" aria-hidden="true"></div>
+
+<a class="skip" href="#view">К содержанию</a>
+
+<header class="nav" id="nav">
+  <div class="nav__in">
+    <a class="mark" href="#home" aria-label="SITE MEMORY AI, на главную">
+      <span class="mark__a">4WARD</span><span class="mark__sep"></span><span class="mark__b">SITE MEMORY</span>
+    </a>
+
+    <nav class="nav__links" aria-label="Разделы платформы">
+      <a href="#scan"      data-route="scan"><i>01</i><b>Scan</b><u>&amp; Identify</u></a>
+      <a href="#memory"    data-route="memory"><i>02</i><b>Memory</b><u>View</u></a>
+      <a href="#studio"    data-route="studio"><i>03</i><b>Studio</b><u>AI Design</u></a>
+      <a href="#world"     data-route="world"><i>04</i><b>World</b><u>Architecture</u></a>
+      <a href="#community" data-route="community"><i>05</i><b>Community</b><u>Hub</u></a>
+    </nav>
+
+    <div class="nav__right">
+      <a class="btn btn--sm btn--solid nav__cta" href="#scan">Исследовать</a>
+      <button class="burger" id="burger" aria-expanded="false" aria-controls="menu" aria-label="Меню">
+        <span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="menu" id="menu" hidden>
+  <div class="menu__in">
+    <p class="eyebrow">Платформа</p>
+    <a href="#home"><i>00</i><span>Главная</span></a>
+    <a href="#scan"><i>01</i><span>Scan &amp; Identify</span><em>Распознать здание</em></a>
+    <a href="#memory"><i>02</i><span>Memory View</span><em>Прошлое и настоящее</em></a>
+    <a href="#studio"><i>03</i><span>AI Design Studio</span><em>Концепция будущего</em></a>
+    <a href="#world"><i>04</i><span>World Architecture</span><em>Библиотека архитектуры</em></a>
+    <a href="#community"><i>05</i><span>Community Hub</span><em>Идеи для города</em></a>
+    <a href="#about"><i>06</i><span>О проекте</span><em>Команда 4WARD</em></a>
+    <p class="menu__foot">Алматы, Казахстан · Архитектура × ИИ</p>
+  </div>
+</div>
+
+<div class="journey" id="journey" hidden>
+  <div class="journey__in">
+    <span class="journey__label">Маршрут объекта</span>
+    <ol class="journey__steps">
+      <li data-step="present"><i></i>Настоящее</li>
+      <li data-step="past"><i></i>Прошлое</li>
+      <li data-step="future"><i></i>Будущее</li>
+      <li data-step="share"><i></i>Публикация</li>
+    </ol>
+    <button class="journey__clear" id="journeyClear" type="button">Сбросить объект</button>
+  </div>
+</div>
+
+<main id="view" class="view" tabindex="-1"></main>
+
+<footer class="foot">
+  <div class="foot__in">
+    <div class="foot__brand">
+      <p class="foot__mark">SITE<br>MEMORY<span>.</span></p>
+      <p class="foot__slogan">Прошлое — наша основа.<br>Будущее — наш проект.</p>
+    </div>
+    <div class="foot__cols">
+      <div>
+        <p class="eyebrow">Платформа</p>
+        <a href="#scan">Scan &amp; Identify</a>
+        <a href="#memory">Memory View</a>
+        <a href="#studio">AI Design Studio</a>
+        <a href="#world">World Architecture</a>
+        <a href="#community">Community Hub</a>
+      </div>
+      <div>
+        <p class="eyebrow">Проект</p>
+        <a href="#about">О проекте</a>
+        <a href="#about-method">Методология</a>
+        <a href="#about-tech">Технологии</a>
+        <a href="#about-limits">Ограничения</a>
+      </div>
+      <div>
+        <p class="eyebrow">Архивы и источники</p>
+        <a href="https://commons.wikimedia.org/" target="_blank" rel="noopener">Wikimedia Commons</a>
+        <a href="https://ru.wikipedia.org/" target="_blank" rel="noopener">Википедия</a>
+        <a href="https://www.wikidata.org/" target="_blank" rel="noopener">Wikidata</a>
+        <a href="https://whc.unesco.org/" target="_blank" rel="noopener">UNESCO World Heritage</a>
+      </div>
+    </div>
+  </div>
+  <div class="foot__bar">
+    <span>Designed by 4WARD · Алматы, Казахстан</span>
+    <span>Архитектура × ИИ</span>
+    <span>EST. 2026</span>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="sheet" id="sheet" hidden>
+  <div class="sheet__scrim" data-close></div>
+  <div class="sheet__panel" role="dialog" aria-modal="true" aria-labelledby="sheetTitle">
+    <div class="sheet__head">
+      <h2 id="sheetTitle" class="sheet__title">Окно</h2>
+      <button class="sheet__x" data-close aria-label="Закрыть">✕</button>
+    </div>
+    <div class="sheet__body" id="sheetBody"></div>
+  </div>
+</div>
+
+<div class="wipe" id="wipe" aria-hidden="true"><span></span><span></span><span></span></div>
+
+<script src="js/data.js"></script>
+<script src="js/core.js"></script>
+<script src="js/graphics.js"></script>
+<script src="js/archive.js"></script>
+<script src="js/views.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

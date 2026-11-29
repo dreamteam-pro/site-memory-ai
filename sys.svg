@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1680" height="1180" viewBox="0 0 1680 1180">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+<path d="M 0 0 L 10 5 L 0 10 z" fill="#B57C88"/></marker></defs>
+<rect width="1680" height="1180" fill="#FDF8F5"/>
+<g font-family="DejaVu Sans, Nunito, system-ui, sans-serif">
+<rect x="610.0" y="30" width="460" height="62" rx="31" fill="#542934" stroke="#542934" stroke-width="1.5"/>
+<text x="840.0" y="66.76" font-size="16" font-weight="800" fill="#F1D6CE" text-anchor="middle">ПОЛЬЗОВАТЕЛЬ — житель, студент, архитектор</text>
+<line x1="840.0" y1="92" x2="840.0" y2="128" stroke="#B57C88" stroke-width="2.2" marker-end="url(#a)"/>
+<rect x="792.4" y="97.0" width="95.2" height="22" rx="11" fill="#FDF8F5" stroke="#C9A5AC" stroke-width="1"/>
+<text x="840.0" y="113.0" font-size="12.5" font-weight="700" fill="#542934" text-anchor="middle">фото здания</text>
+<rect x="60" y="128" width="1560" height="118" rx="18" fill="#FAF0EC" stroke="#CEACA6" stroke-width="1.5"/>
+<text x="80" y="154" font-size="15" font-weight="800" letter-spacing="1.6" fill="#B57C88">ИНТЕРФЕЙС · ВЕБ-ПЛАТФОРМА SITE MEMORY AI · HTML + CSS + JS БЕЗ ФРЕЙМВОРКОВ, ГРАФИКА НА CANVAS</text>
+<rect x="82.0" y="172" width="285.6" height="56" rx="12" fill="#F1D6CE" stroke="#CEACA6" stroke-width="1.5"/>
+<text x="224.8" y="195.04" font-size="14" font-weight="500" fill="#542934" text-anchor="middle">01 Scan</text>
+<text x="224.8" y="215.04" font-size="14" font-weight="500" fill="#542934" text-anchor="middle">&amp; Identify</text>
+<rect x="389.6" y="172" width="285.6" height="56" rx="12" fill="#F1D6CE" stroke="#CEACA6" stroke-width="1.5"/>
+<text x="532.4000000000001" y="195.04" font-size="14" font-weight="500" fill="#542934" text-anchor="middle">02 Memory</text>
+<text x="532.4000000000001" y="215.04" font-size="14" font-weight="500" fill="#542934" text-anchor="middle">View</text>
+<rect x="697.2" y="172" width="285.6" height="56" rx="12" fill="#F1D6CE" stroke="#CEACA6" stroke-width="1.5"/>
+<text x="840.0" y="195.04" font-size="14" font-weight="500" fill="#542934" text-anchor="middle">03 AI Design</text>
+<text x="840.0" y="215.04" font-size="14" font-weight="500" fill="#542934" text-anchor="middle">Studio</text>
+<rect x="1004.8000000000001" y="172" width="285.6" height="56" rx="12" fill="#F1D6CE" stroke="#CEACA6" stroke-width="1.5"/>
+<text x="1147.6000000000001" y="195.04" font-size="14" font-weight="500" fill="#542934" text-anchor="middle">04 World</text>
+<text x="1147.6000000000001" y="215.04" font-size="14" font-weight="500" fill="#542934" text-anchor="middle">Architecture</text>
+<rect x="1312.4" y="172" width="285.6" height="56" rx="12" fill="#F1D6CE" stroke="#CEACA6" stroke-width="1.5"/>
+<text x="1455.2" y="195.04" font-size="14" font-weight="500" fill="#542934" text-anchor="middle">05 Community</text>
+<text x="1455.2" y="215.04" font-size="14" font-weight="500" fill="#542934" text-anchor="middle">Hub</text>
+<line x1="330" y1="246" x2="330" y2="300" stroke="#B57C88" stroke-width="2.2" marker-end="url(#a)"/>
+<line x1="1150" y1="246" x2="1150" y2="300" stroke="#B57C88" stroke-width="2.2" marker-end="url(#a)"/>
+<rect x="60" y="300" width="540" height="150" rx="18" fill="#FAF0EC" stroke="#CEACA6" stroke-width="1.5"/>
+<text x="80" y="326" font-size="15" font-weight="800" letter-spacing="1.6" fill="#B57C88">РАСЧЁТ В БРАУЗЕРЕ · БЕЗ ИИ</text>
+<rect x="84" y="334" width="492" height="96" rx="12" fill="#FFFFFF" stroke="#CEACA6" stroke-width="1.5"/>
+<text x="330.0" y="357.61" font-size="13.5" font-weight="500" fill="#542934" text-anchor="middle">Измерение загруженного снимка</text>
+<text x="330.0" y="377.11" font-size="13.5" font-weight="500" fill="#542934" text-anchor="middle">палитра · средняя яркость и контраст · насыщенность</text>
+<text x="330.0" y="396.61" font-size="13.5" font-weight="500" fill="#542934" text-anchor="middle">симметрия половин кадра · оператор Собеля</text>
+<text x="330.0" y="416.11" font-size="13.5" font-weight="500" fill="#542934" text-anchor="middle">плотность контуров</text>
+<rect x="640" y="300" width="980" height="150" rx="18" fill="#FAF0EC" stroke="#CEACA6" stroke-width="1.5"/>
+<text x="660" y="326" font-size="15" font-weight="800" letter-spacing="1.6" fill="#B57C88">ИИ · CLAUDE (ANTHROPIC) · ВХОД: СНИМОК + ТЕКСТ · ВЫХОД: СТРОГИЙ JSON ПО СХЕМЕ</text>
+<rect x="658.0" y="338" width="174.4" height="88" rx="12" fill="#F7E8E3" stroke="#CEACA6" stroke-width="1.5"/>
+<text x="745.2" y="377.11" font-size="13.5" font-weight="500" fill="#542934" text-anchor="middle">Разбор объекта</text>
+<text x="745.2" y="396.61" font-size="13.5" font-weight="500" fill="#542934" text-anchor="middle">и Site DNA</text>
+<rect x="850.4" y="338" width="174.4" height="88" rx="12" fill="#F7E8E3" stroke="#CEACA6" stroke-width="1.5"/>
+<text x="937.6" y="377.11" font-size="13.5" font-weight="500" fill="#542934" text-anchor="middle">История и запросы</text>
+<text x="937.6" y="396.61" font-size="13.5" font-weight="500" fill="#542934" text-anchor="middle">к архивам</text>
+<rect x="1042.8" y="338" width="174.4" height="88" rx="12" fill="#F7E8E3" stroke="#CEACA6" stroke-width="1.5"/>
+<text x="1130.0" y="377.11" font-size="13.5" font-weight="500" fill="#542934" text-anchor="middle">Сравнение</text>
+<text x="1130.0" y="396.61" font-size="13.5" font-weight="500" fill="#542934" text-anchor="middle">прошлое / настоящее</text>
+<rect x="1235.2" y="338" width="174.4" height="88" rx="12" fill="#F7E8E3" stroke="#CEACA6" stroke-width="1.5"/>
+<text x="1322.4" y="377.11" font-size="13.5" font-weight="500" fill="#542934" text-anchor="middle">Три концепции</text>
+<text x="1322.4" y="396.61" font-size="13.5" font-weight="500" fill="#542934" text-anchor="middle">модернизации</text>
+<rect x="1427.6" y="338" width="174.4" height="88" rx="12" fill="#F7E8E3" stroke="#CEACA6" stroke-width="1.5"/>
+<text x="1514.8" y="377.11" font-size="13.5" font-weight="500" fill="#542934" text-anchor="middle">Разметка кадра</text>
+<text x="1514.8" y="396.61" font-size="13.5" font-weight="500" fill="#542934" text-anchor="middle">для рендера</text>
+<rect x="1130" y="490" width="490" height="96" rx="12" fill="#FFFFFF" stroke="#B57C88" stroke-width="1.5"/>
+<text x="1375.0" y="523.36" font-size="13.5" font-weight="800" fill="#542934" text-anchor="middle">ОТКРЫТЫЕ АРХИВЫ</text>
+<text x="1375.0" y="542.86" font-size="13.5" font-weight="500" fill="#542934" text-anchor="middle">Wikimedia Commons API · Openverse API</text>
+<text x="1375.0" y="562.36" font-size="13.5" font-weight="500" fill="#542934" text-anchor="middle">возвращают снимок + автор, лицензия, дата</text>
+<path d="M 937.6 426 L 937.6 460 L 1100 460 L 1100 520 L 1130 520" fill="none" stroke="#B57C88" stroke-width="2.2" marker-end="url(#a)"/>
+<rect x="868.4" y="460.0" width="138.4" height="22" rx="11" fill="#FDF8F5" stroke="#C9A5AC" stroke-width="1"/>
+<text x="937.6" y="476.0" font-size="12.5" font-weight="700" fill="#542934" text-anchor="middle">поисковые запросы</text>
+<rect x="60" y="490" width="480" height="96" rx="12" fill="#FFFFFF" stroke="#B57C88" stroke-width="1.5"/>
+<text x="300.0" y="523.36" font-size="13.5" font-weight="800" fill="#542934" text-anchor="middle">БАЗА ПЛАТФОРМЫ (js/data.js)</text>
+<text x="300.0" y="542.86" font-size="13.5" font-weight="500" fill="#542934" text-anchor="middle">19 объектов · 11 направлений · 7 сценариев</text>
+<text x="300.0" y="562.36" font-size="13.5" font-weight="500" fill="#542934" text-anchor="middle">16 параметров · ссылка на источник у каждого объекта</text>
+<path d="M 300 490 L 300 470 L 40 470 L 40 187 L 60 187" fill="none" stroke="#B57C88" stroke-width="2.2" marker-end="url(#a)"/>
+<rect x="60" y="630" width="1560" height="0.1" rx="18" fill="#FDF8F5" stroke="#FDF8F5" stroke-width="1.5"/>
+<rect x="200" y="620" width="1280" height="76" rx="16" fill="#542934" stroke="#542934" stroke-width="1.5"/>
+<text x="840.0" y="653.04" font-size="14" font-weight="800" fill="#F1D6CE" text-anchor="middle">ПРОВЕРКА ОТВЕТА КОДОМ ПЕРЕД ПОКАЗОМ</text>
+<text x="840.0" y="673.04" font-size="14" font-weight="500" fill="#F1D6CE" text-anchor="middle">числа зажимаются в допустимые диапазоны · цвета только #RRGGBB · ссылки только https · текст вставляется как текст</text>
+<line x1="330" y1="450" x2="330" y2="620" stroke="#B57C88" stroke-width="2.2" marker-end="url(#a)"/>
+<line x1="900" y1="450" x2="900" y2="620" stroke="#B57C88" stroke-width="2.2" marker-end="url(#a)"/>
+<path d="M 1375 586 L 1375 604 L 1200 604 L 1200 620" fill="none" stroke="#B57C88" stroke-width="2.2" marker-end="url(#a)"/>
+<rect x="430" y="748" width="820" height="76" rx="12" fill="#F7E8E3" stroke="#B57C88" stroke-width="1.5"/>
+<text x="840.0" y="781.04" font-size="14" font-weight="800" fill="#542934" text-anchor="middle">РЕНДЕР НА CANVAS ПОВЕРХ СНИМКА ПОЛЬЗОВАТЕЛЯ</text>
+<text x="840.0" y="801.04" font-size="14" font-weight="500" fill="#542934" text-anchor="middle">пиксели существующего здания остаются исходными — дорисовываются только предлагаемые изменения</text>
+<line x1="840" y1="696" x2="840" y2="748" stroke="#B57C88" stroke-width="2.2" marker-end="url(#a)"/>
+<path d="M 1514.8 426 L 1514.8 452 L 1652 452 L 1652 726 L 1150 726 L 1150 748" fill="none" stroke="#B57C88" stroke-width="2.2" marker-end="url(#a)"/>
+<rect x="1560" y="820" width="104" height="24" rx="12" fill="#FDF8F5" stroke="#C9A5AC" stroke-width="1"/>
+<text x="1612" y="837" font-size="12.5" font-weight="700" fill="#542934" text-anchor="middle">план рендера</text>
+<rect x="200" y="876" width="1280" height="86" rx="12" fill="#FFFFFF" stroke="#B57C88" stroke-width="1.5"/>
+<text x="840.0" y="904.04" font-size="14" font-weight="800" fill="#542934" text-anchor="middle">РЕЗУЛЬТАТ ПОЛЬЗОВАТЕЛЮ</text>
+<text x="840.0" y="924.04" font-size="14" font-weight="500" fill="#542934" text-anchor="middle">разбор и Site DNA · архивный снимок с автором и лицензией · сравнение было / стало</text>
+<text x="840.0" y="944.04" font-size="14" font-weight="500" fill="#542934" text-anchor="middle">три концепции с ограничениями · ИИ-рендер концепции · готовая публикация</text>
+<line x1="840" y1="824" x2="840" y2="876" stroke="#B57C88" stroke-width="2.2" marker-end="url(#a)"/>
+<path d="M 260 696 L 260 720 L 150 720 L 150 900 L 200 900" fill="none" stroke="#B57C88" stroke-width="2.2" marker-end="url(#a)"/>
+<rect x="60" y="1010" width="480" height="86" rx="12" fill="#FFFFFF" stroke="#CEACA6" stroke-width="1.5"/>
+<text x="300.0" y="1038.36" font-size="13.5" font-weight="800" fill="#542934" text-anchor="middle">ХРАНИЛИЩЕ БРАУЗЕРА</text>
+<text x="300.0" y="1057.86" font-size="13.5" font-weight="500" fill="#542934" text-anchor="middle">текущий проект: снимок, разбор, история,</text>
+<text x="300.0" y="1077.36" font-size="13.5" font-weight="500" fill="#542934" text-anchor="middle">архивный снимок, ТЗ, концепции, рендеры</text>
+<rect x="600" y="1010" width="480" height="86" rx="12" fill="#FFFFFF" stroke="#CEACA6" stroke-width="1.5"/>
+<text x="840.0" y="1038.36" font-size="13.5" font-weight="800" fill="#542934" text-anchor="middle">ОБЩАЯ БАЗА АРТЕФАКТА</text>
+<text x="840.0" y="1057.86" font-size="13.5" font-weight="500" fill="#542934" text-anchor="middle">лента идей Community Hub</text>
+<text x="840.0" y="1077.36" font-size="13.5" font-weight="500" fill="#542934" text-anchor="middle">фотографии объектов библиотеки</text>
+<rect x="1140" y="1010" width="480" height="86" rx="12" fill="#FFFFFF" stroke="#CEACA6" stroke-width="1.5"/>
+<text x="1380.0" y="1038.36" font-size="13.5" font-weight="800" fill="#542934" text-anchor="middle">ВОЗВРАТ ПОЛЬЗОВАТЕЛЮ</text>
+<text x="1380.0" y="1057.86" font-size="13.5" font-weight="500" fill="#542934" text-anchor="middle">идея видна другим участникам,</text>
+<text x="1380.0" y="1077.36" font-size="13.5" font-weight="500" fill="#542934" text-anchor="middle">специалист может откликнуться</text>
+<line x1="300" y1="962" x2="300" y2="1010" stroke="#B57C88" stroke-width="2.2" marker-end="url(#a)"/>
+<line x1="840" y1="962" x2="840" y2="1010" stroke="#B57C88" stroke-width="2.2" marker-end="url(#a)"/>
+<line x1="1380" y1="962" x2="1380" y2="1010" stroke="#B57C88" stroke-width="2.2" marker-end="url(#a)"/>
+<text x="1656" y="1162" font-size="13" font-weight="700" fill="#CEACA6" text-anchor="end">SITE MEMORY AI · 4WARD · схема работы системы</text>
+</g></svg>
